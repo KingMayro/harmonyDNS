@@ -13,11 +13,13 @@ Please submit any issues to Harmony Support.
 
 ## How to run:
 
-Required packages are installable with the following command:
+Download the source code and unzip it somewhere.
+
+Required packages are installable with the following command (on Windows, exclude sudo):
 
     sudo python3 -m pip install -r requirements.txt
 
-Required Python version: 3.6+, tested with 3.9.9
+Required Python version: 3.6+, tested with 3.9.9 (on Windows, exclude sudo)
 
     sudo python3 sudomemoDNS.py
 
