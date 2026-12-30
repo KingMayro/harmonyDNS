@@ -1,19 +1,17 @@
-![sudomemoDNS Logo](/sudomemoDNS_banner.png)
-### This server will allow you to connect to Sudomemo when your Internet Service Provider does not work with custom DNS.
+This is forked from Sudomemo's sudomemoDNS. If you are trying to connect to Sudomemo, use sudomemoDNS instead.
+
+## HarmonyDNS
+This server will allow you to connect to Harmony when your Internet Service Provider does not work with custom DNS.
 
 ## Setup
 
-The setup process does not differ from what is shown at https://flipnot.es/setup except for the values to enter in your custom DNS settings.
+The setup process does not differ from what is shown at https://harmony.gallery/join except for the values to enter in your custom DNS settings.
 
 First, make sure that your console is connected to the same network as this computer.
 
-Please submit any issues to Sudomemo Support.
+Please submit any issues to Harmony Support.
 
-## Running on Windows:
-
-Run the .exe provided in this release. You may have to click past a warning from Windows SmartScreen (as it sometimes turns its nose up at applications bundled by PyInstaller) or your firewall (as it needs to listen for DNS requests).
-
-## Running on anything else:
+## How to run:
 
 Required packages are installable with the following command:
 
@@ -28,12 +26,12 @@ Note: `python3` is assumed to be the name of your python binary, if it is not th
 ## What you'll see when it starts up
 
     +===============================+
-    |      Sudomemo DNS Server      |
-    |         Version 1.2.1         |
+    |       Harmony DNS Server      |
+    |         Version 1.3.1         |
     +===============================+
 
-    == Welcome to sudomemoDNS! ==
-    This server will allow you to connect to Sudomemo when your Internet Service Provider does
+    == Welcome to harmonyDNS! ==
+    This server will allow you to connect to Harmony when your Internet Service Provider does
     not work with custom DNS.
 
     == How To Use ==
@@ -46,7 +44,7 @@ Note: `python3` is assumed to be the name of your python binary, if it is not th
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
     == Getting Help ==
-    Need help? Visit our Discord server or check out https://support.sudomemo.net
+    Need help? Visit our Discord server or check out https://support.harmony.gallery
 
 ## Building on Windows
 
