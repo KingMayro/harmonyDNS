@@ -21,7 +21,7 @@ Required packages are installable with the following command (on Windows, exclud
 
 Required Python version: 3.6+, tested with 3.9.9 (on Windows, exclude sudo)
 
-    sudo python3 sudomemoDNS.py
+    sudo python3 HarmonyDNS.py
 
 Note: `python3` is assumed to be the name of your python binary, if it is not then it will need to be substituted with the name and/or path of your binary.
 
